@@ -30,9 +30,9 @@
   * Lifts
   * Robot locations
   * Robot trajectories
-● Robots
+* Robots
   * Robot state display
-● Tasks
+* Tasks
   * Task history display
   * Sorting of task history, by ID, category, assigned robot, starting time, ending time and current
 status
