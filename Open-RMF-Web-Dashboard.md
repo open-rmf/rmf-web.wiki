@@ -1,13 +1,13 @@
 # Development roadmap
 
 - [ ] Migrate to a 3D map visualization using `react-three-fiber`, this will resolve multi-level issues as well
-- [ ] Notifications and alerts system, for when tasks are completed, or when warnings or errors occur. An overlay to appear notifying users that something has happened.
+- [x] Notifications and alerts system, for when tasks are completed, or when warnings or errors occur. An overlay to appear notifying users that something has happened.
 - [ ] Task scheduling system, to allow scheduling of recurring tasks
 - [ ] Saving favorite tasks, to allow quick access to frequently requested tasks
 - [ ] Support upload and request of composable tasks
 - [ ] Time of task request, to be displayed for each task in Task History, and as a field to be sorted and filtered
 - [ ] User interactions with tabs to be persistent after navigating away to other tabs. For example, zooming into a particular location on the Map tab, checking the Task tab, and back to Map tab, the view should remain the same
-- [ ] Export entire Task history, that is stored on database
+- [x] Export entire Task history, that is stored on database
 - [ ] Reconfigure Infrastructure tab to Map tab, where only the map visualization is present
 - [ ] Reconfigure Robot tab to Status tab, where all infrastructure and robots statues will be displayed
 - [ ] In-depth view of robot or infrastructure status and information will be available as an overlay when clicked
